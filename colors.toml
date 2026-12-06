@@ -1,0 +1,40 @@
+# Keeper: one night in a lighthouse, from the storm at dusk to a calm dawn.
+# Night-sea surfaces, whitewash linen text and the warm amber of the lamp.
+mode = "dark"
+
+accent = "#e8a95b"
+selection = "#26323f"
+muted = "#7d8b98"
+
+splash_accent = "#e8a95b"
+splash_foreground = "#e9dfcd"
+
+background = "#11171e"
+dark_background = "#0d1217"
+darker_background = "#090d11"
+lighter_background = "#19212a"
+
+foreground = "#e3d9c6"
+dark_foreground = "#b3a994"
+light_foreground = "#ede4d3"
+bright_foreground = "#faf3e6"
+
+red = "#e5806e"
+yellow = "#ecc67e"
+orange = "#e7975f"
+green = "#a9c48f"
+cyan = "#7fc8bf"
+blue = "#89abd3"
+magenta = "#d39dbb"
+brown = "#a57b55"
+
+bright_red = "#f2a193"
+bright_yellow = "#f6dba3"
+bright_green = "#c4d9ad"
+bright_cyan = "#a3dcd4"
+bright_blue = "#aec7e6"
+bright_magenta = "#e5bcd3"
+
+# One solid colour: lamp amber on the focused window, night sea on the rest.
+hyprland_active_border = "rgba(e8a95bff)"
+hyprland_inactive_border = "rgba(2b3744aa)"

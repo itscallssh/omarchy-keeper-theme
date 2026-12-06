@@ -1,0 +1,60 @@
+/**
+ * @name Keeper
+ * @description One night in a lighthouse: night-sea surfaces, whitewash text, lamp-amber accent.
+ * @author itscallssh
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-darker, .theme-midnight {
+  --keeper-bg: #11171e; --keeper-bg-dark: #0d1217; --keeper-bg-darker: #090d11; --keeper-bg-light: #19212a;
+  --keeper-sel: #26323f; --keeper-muted: #7d8b98; --keeper-fg: #e3d9c6; --keeper-fg-bright: #faf3e6;
+  --keeper-amber: #e8a95b; --keeper-seaglass: #7fc8bf; --keeper-red: #e5806e; --keeper-green: #a9c48f;
+
+  --background-primary: var(--keeper-bg);
+  --background-secondary: var(--keeper-bg-dark);
+  --background-secondary-alt: var(--keeper-bg-darker);
+  --background-tertiary: var(--keeper-bg-darker);
+  --background-base-low: var(--keeper-bg-dark);
+  --background-base-lower: var(--keeper-bg-darker);
+  --background-base-lowest: var(--keeper-bg-darker);
+  --background-surface-high: var(--keeper-bg-light);
+  --background-surface-higher: var(--keeper-bg-light);
+  --background-surface-highest: var(--keeper-sel);
+  --background-floating: var(--keeper-bg-dark);
+  --background-modifier-hover: rgba(232, 169, 91, 0.06);
+  --background-modifier-selected: rgba(232, 169, 91, 0.12);
+  --background-modifier-active: rgba(232, 169, 91, 0.16);
+  --background-mentioned: rgba(232, 169, 91, 0.10);
+  --background-mentioned-hover: rgba(232, 169, 91, 0.14);
+  --channeltextarea-background: var(--keeper-bg-light);
+  --modal-background: var(--keeper-bg);
+  --modal-footer-background: var(--keeper-bg-dark);
+  --chat-background-default: var(--keeper-bg);
+
+  --text-normal: var(--keeper-fg);
+  --text-default: var(--keeper-fg);
+  --text-muted: var(--keeper-muted);
+  --text-strong: var(--keeper-fg-bright);
+  --header-primary: var(--keeper-fg-bright);
+  --header-secondary: var(--keeper-muted);
+  --interactive-normal: #b3a994;
+  --interactive-hover: var(--keeper-fg);
+  --interactive-active: var(--keeper-fg-bright);
+  --interactive-muted: #3b4a59;
+  --channels-default: var(--keeper-muted);
+  --text-link: var(--keeper-seaglass);
+
+  --brand-500: var(--keeper-amber);
+  --brand-560: #d69548;
+  --brand-600: #c4843c;
+  --brand-experiment: var(--keeper-amber);
+  --brand-experiment-560: #d69548;
+  --status-positive: var(--keeper-green);
+  --status-danger: var(--keeper-red);
+  --status-warning: #ecc67e;
+  --info-positive-foreground: var(--keeper-green);
+  --info-danger-foreground: var(--keeper-red);
+  --border-subtle: #26323f;
+  --border-faint: #19212a;
+  --scrollbar-auto-thumb: #26323f;
+  --scrollbar-thin-thumb: #26323f;
+}

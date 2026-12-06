@@ -1,0 +1,29 @@
+system: "base24"
+name: "Keeper"
+author: "Saman Shirdel (itscallssh)"
+variant: "dark"
+palette:
+  base00: "#11171e" # Night Sea
+  base01: "#19212a" # Wet Slate
+  base02: "#26323f" # Storm Glass
+  base03: "#7d8b98" # Sea Mist
+  base04: "#b3a994" # Sailcloth
+  base05: "#e3d9c6" # Whitewash
+  base06: "#ede4d3" # Linen
+  base07: "#faf3e6" # First Light
+  base08: "#e5806e" # Signal Red
+  base09: "#e7975f" # Stove Ember
+  base0A: "#ecc67e" # Lamp Oil
+  base0B: "#a9c48f" # Headland Grass
+  base0C: "#7fc8bf" # Sea Glass
+  base0D: "#89abd3" # Blue Hour
+  base0E: "#d39dbb" # Sea Thrift
+  base0F: "#a57b55" # Oak Desk
+  base10: "#0d1217" # Deep Water
+  base11: "#090d11" # Midnight Swell
+  base12: "#f2a193"
+  base13: "#f6dba3"
+  base14: "#c4d9ad"
+  base15: "#a3dcd4"
+  base16: "#aec7e6"
+  base17: "#e5bcd3"
